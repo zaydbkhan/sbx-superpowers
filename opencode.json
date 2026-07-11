@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": ["/opt/superpowers"],
+  "model": "opencode/deepseek-v4-flash",
+  "small_model": "opencode/deepseek-v4-flash"
+}
