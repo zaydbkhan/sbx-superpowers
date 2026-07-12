@@ -10,7 +10,7 @@ name: Rebuild opencode-superpowers template
 on:
   schedule:
     # Every Monday at 09:00 UTC. Adjust to taste.
-    - cron: "0 9 * * 1"
+    - cron: "0 9 * * *"
   workflow_dispatch: {}   # lets you trigger a rebuild manually from the Actions tab
   push:
     branches: [main]
