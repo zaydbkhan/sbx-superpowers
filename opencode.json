@@ -6,7 +6,7 @@
   "provider": {
     "nvidia": {
       "options": {
-        "apiKey": "{env:sbx-cs-Kup5FDTTgbZk8ckA}"
+        "apiKey": "{env:NVIDIA_API_KEY}"
       },
       "models": {
         "z-ai/glm-5.2": {
