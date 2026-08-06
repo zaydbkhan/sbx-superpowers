@@ -39,13 +39,15 @@
     "explore": {
       "model": "opencode/deepseek-v4-flash-free"
     },
-    "worker": {
-      "model": "opencode/deepseek-v4-flash-free"
-    },
     "general": {
       "model": "opencode/deepseek-v4-flash-free"
     },
     "scout": {
+      "model": "opencode/deepseek-v4-flash-free"
+    },
+    "worker": {
+      "description": "Subagent for specifically orchestrator/worker programming tasks, offloading straightforward, well-scoped changes and review tasks to save cost and increase speed.",
+      "mode": "subagent",
       "model": "opencode/deepseek-v4-flash-free"
     }
   }
