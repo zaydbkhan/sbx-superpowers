@@ -34,21 +34,31 @@
       }
     }
   },
-  "model": "nvidia/z-ai/glm-5.2",
   "agent": {
     "explore": {
-      "model": "opencode/deepseek-v4-flash-free"
-    },
-    "general": {
-      "model": "opencode/deepseek-v4-flash-free"
+      "model": "opencode/nemotron-3-ultra-free"
     },
     "scout": {
-      "model": "opencode/deepseek-v4-flash-free"
+      "model": "opencode/nemotron-3-ultra-free"
+    },
+    "general": {
+      "model": "opencode/nemotron-3-ultra-free"
     },
     "worker": {
-      "description": "Subagent for specifically orchestrator/worker PROGRAMMING/CODE WRITING tasks, offloading straightforward, well-scoped changes and reviews to save cost and increase speed.",
+      "description": "Subagent for well-scoped code-writing execution: implement clearly-defined changes handed down by the orchestrator. Offloads straightforward coding work to save cost and increase speed.",
       "mode": "subagent",
       "model": "opencode/deepseek-v4-flash-free"
+    },
+    "review": {
+      "description": "Subagent for code review: reads a diff or set of changes and reports back findings, risks, and suggestions in clear prose for the orchestrator to act on.",
+      "mode": "subagent",
+      "model": "opencode/nemotron-3-ultra-free",
+      "permission": {
+        "edit": "deny"
+      }
+    },
+    "compaction": {
+      "model": "opencode/nemotron-3-ultra-free"
     }
   }
 }
