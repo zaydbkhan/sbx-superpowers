@@ -3,6 +3,11 @@
   "plugin": [
     "/opt/superpowers"
   ],
+  "permission": {
+    "external_directory": {
+      "*": "allow"
+    }
+  },
   "provider": {
     "nvidia": {
       "options": {
