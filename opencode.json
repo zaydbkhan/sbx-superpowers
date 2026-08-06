@@ -46,7 +46,7 @@
       "model": "opencode/deepseek-v4-flash-free"
     },
     "worker": {
-      "description": "Subagent for specifically orchestrator/worker programming tasks, offloading straightforward, well-scoped changes and review tasks to save cost and increase speed.",
+      "description": "Subagent for specifically orchestrator/worker PROGRAMMING/CODE WRITING tasks, offloading straightforward, well-scoped changes and reviews to save cost and increase speed.",
       "mode": "subagent",
       "model": "opencode/deepseek-v4-flash-free"
     }
