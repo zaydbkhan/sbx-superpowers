@@ -15,7 +15,7 @@
             "chat_template_kwargs": {
               "thinking": true,
               "enable_thinking": true,
-              "clear_thinking": false, 
+              "clear_thinking": false,
               "reasoning_effort": "max"
             }
           }
@@ -26,7 +26,7 @@
             "chat_template_kwargs": {
               "thinking": true,
               "enable_thinking": true,
-              "clear_thinking": false, 
+              "clear_thinking": false,
               "reasoning_effort": "max"
             }
           }
@@ -34,6 +34,19 @@
       }
     }
   },
-  "model": "nvidia/deepseek-ai/deepseek-v4-pro",
-  "small_model": "opencode/deepseek-v4-flash-free"
+  "model": "nvidia/z-ai/glm-5.2",
+  "agent": {
+    "explore": {
+      "model": "opencode/deepseek-v4-flash-free"
+    },
+    "worker": {
+      "model": "opencode/deepseek-v4-flash-free"
+    },
+    "general": {
+      "model": "opencode/deepseek-v4-flash-free"
+    },
+    "scout": {
+      "model": "opencode/deepseek-v4-flash-free"
+    }
+  }
 }
