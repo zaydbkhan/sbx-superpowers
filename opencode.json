@@ -24,46 +24,35 @@
               "reasoning_effort": "max"
             }
           }
-        },
-        "deepseek-ai/deepseek-v4-pro": {
-          "name": "Deepseek V4 Pro (NVIDIA NIM)",
-          "options": {
-            "chat_template_kwargs": {
-              "thinking": true,
-              "enable_thinking": true,
-              "clear_thinking": false,
-              "reasoning_effort": "max"
-            }
-          }
         }
       }
     }
   },
   "agent": {
     "explore": {
-      "model": "opencode/nemotron-3-ultra-free"
+      "model": "opencode/big-pickle"
     },
     "scout": {
-      "model": "opencode/nemotron-3-ultra-free"
+      "model": "opencode/big-pickle"
     },
     "general": {
-      "model": "opencode/nemotron-3-ultra-free"
+      "model": "opencode/big-pickle"
     },
     "worker": {
       "description": "Subagent for well-scoped code-writing execution: implement clearly-defined changes handed down by the orchestrator. Offloads straightforward coding work to save cost and increase speed.",
       "mode": "subagent",
-      "model": "opencode/nemotron-3-ultra-free"
+      "model": "opencode/big-pickle"
     },
     "review": {
       "description": "Subagent for code review: reads a diff or set of changes and reports back findings, risks, and suggestions in clear prose for the orchestrator to act on.",
       "mode": "subagent",
-      "model": "opencode/nemotron-3-ultra-free",
+      "model": "opencode/big-pickle",
       "permission": {
         "edit": "deny"
       }
     },
     "compaction": {
-      "model": "opencode/nemotron-3-ultra-free"
+      "model": "opencode/big-pickle"
     }
   }
 }
